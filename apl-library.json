@@ -1,20 +1,20 @@
 {
-  "name": "ufo2ft",
-  "package": "ufo2ft",
-  "version": "1.0.0",
-  "title": "مكتبة ufo2ft — مكتبة ufo2ft للغة APL للغة APL",
-  "description": "مكتبة ufo2ft للغة APL. كلمات عربية للغة APL تلف حزمة ufo2ft.",
-  "entry": "ufo2ft_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ufo2ft"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ufo2ft"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ufo2ft"
+ "name": "ufo2ft",
+ "package": "ufo2ft",
+ "version": "1.0.0",
+ "title": "مكتبة ufo2ft للغة APL",
+ "description": "مكتبة ufo2ft للغة APL. كلمات عربية للغة APL تلف حزمة ufo2ft.",
+ "entry": "ufo2ft_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ufo2ft"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ufo2ft"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ufo2ft"
 }
