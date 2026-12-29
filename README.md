@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ufo2ft للغة APL
 
 مكتبة ufo2ft للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ufo2ft`.
